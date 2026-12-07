@@ -37,9 +37,26 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
 
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TCP/IP Protocol Suite</title>
+</head>
+<body>
+  <h1>TCP/IP Protocol Suite</h1>
+  <p>Name: SRINIVASAN K| Reg No: 26018349</p>
+  <ul>
+    <li>Application Layer: HTTP, HTTPS, FTP, SMTP, DNS, DHCP, Telnet, SSH</li>
+    <li>Transport Layer: TCP, UDP</li>
+    <li>Internet Layer: IP, ICMP, ARP</li>
+    <li>Network Access Layer: Ethernet, Wi-Fi</li>
+  </ul>
+</body>
+</html>
 
 ## OUTPUT:
 
+![alt text](image-1.png)
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
